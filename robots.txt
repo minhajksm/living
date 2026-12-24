@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://living.qasmin.com/sitemap.xml
